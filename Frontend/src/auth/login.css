@@ -1,0 +1,210 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FULL PAGE */
+.login-page-full {
+  height: 100vh;
+  width: 100%;
+    position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092")
+      center/cover no-repeat;
+  overflow: hidden;
+}
+
+/* OVERLAY LAYOUT */
+.login-hero-overlay {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+}
+
+/* LEFT TEXT */
+.hero-text {
+  max-width: 520px;
+}
+
+.hero-text .brand {
+  color: #ff9f1c;
+  font-weight: 800;
+  letter-spacing: 4px;
+  font-size: 18px;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  font-weight: 900;
+  color: white;
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.hero-text p {
+  color: #e5e7eb;
+  font-size: 16px;
+  max-width: 420px;
+}
+
+/* LOGIN CARD */
+.login-glass-card {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.116);
+  backdrop-filter: blur(7px);
+  padding: 42px;
+  border-radius: 22px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.7);
+  animation: fadeUp 0.7s ease;
+}
+
+/* CARD TEXT */
+.login-glass-card h2 {
+  color: white;
+  font-size: 30px;
+}
+
+.login-glass-card p {
+  color: #cbd5e1;
+  margin-bottom: 22px;
+}
+
+/* INPUTS */
+.login-glass-card input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: none;
+  margin-bottom: 16px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* BUTTON */
+.login-glass-card button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.login-glass-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 35px rgba(255,140,60,0.45);
+}
+
+/* REGISTER */
+.register-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #d1d5db;
+  text-align: center;
+}
+
+.register-text a {
+  color: #ff9f1c;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-text a:hover {
+  text-decoration: underline;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .login-hero-overlay {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+}
+/* NAVBAR */
+.crave-navbar {
+  position: absolute;          /* 🔥 floats over hero */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 20;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.65),
+    rgba(0,0,0,0)
+  );
+}
+
+.nav-logo {
+  color: #ffffff;
+  font-weight: 900;
+  letter-spacing: 2px;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff9f1c;
+}
+
+.nav-logout {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.6);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.nav-logout:hover {
+  background: #ff9f1c;
+  border-color: #ff9f1c;
+  color: black;
+}
